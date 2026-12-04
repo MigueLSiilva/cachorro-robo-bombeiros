@@ -14,3 +14,6 @@ Além do processamento embarcado no microcomputador do robô, o projeto conta co
 - **Fase 1 – Rcebimento do Cachorro Robô [14/10/2026]** 
   ![Cachorro Robô](cachorro/cachorroRobo.png)
   ![Registo do recebimento](cachorro/Captura%20de%20imagem_20261204_113023.png)
+  Após o recebimento do robô, realizamos um alinhamento de ideias diretamente com o **Corpo de Bombeiros** para entender as demandas operacionais em campo e   definir as prioridades de uso dos óculos de visão em primeira pessoa (FPV) e da IA embarcada nas missões.
+  
+- **Fase 2 – Recesso Final de Ano**
