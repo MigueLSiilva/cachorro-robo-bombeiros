@@ -22,4 +22,4 @@ Além do processamento embarcado no microcomputador do robô, o projeto conta co
 
 - **Fase 2 – Recesso Final de Ano**
   
-- **Fase 2 – Recesso Final de Ano**
+
