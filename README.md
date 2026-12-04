@@ -13,4 +13,4 @@ Além do processamento embarcado no microcomputador do robô, o projeto conta co
 ## 📅 Linha do tempo
 - **Fase 1 – Rcebimento do Cachorro Robô [14/10/2026]** 
   ![Cachorro Robô](cachorro/cachorroRobo.png)
-  ![Registo do recebimento](cachorro/Captura%20de%20imagem_20261204_113023.png)
+  !(cachorro/Captura%20de%20imagem_20261204_113023.png)
