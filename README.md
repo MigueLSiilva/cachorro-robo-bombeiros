@@ -11,4 +11,4 @@ Dentro dessa iniciativa, nosso grupo de robótica assumiu o desafio de integrar 
 Além do processamento embarcado no microcomputador do robô, o projeto conta com o apoio do **supercomputador destinado pelo governo ao Instituto de Computação**, sob responsabilidade do próprio IC, viabilizando o treinamento e o aprimoramento dos modelos de Inteligência Artificial aplicados ao cão-robô.
 
 ## 📅 Linha do tempo
-- **Fase 1 – Rcebimento do Cachorro Robô** 
+- **Fase 1 – Rcebimento do Cachorro Robô [14/10/2026]** 
