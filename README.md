@@ -6,30 +6,9 @@ Robô quadrúpede para apoio ao **Corpo de Bombeiros**, com **óculos de visão 
 **Contexto:** Projeto de extensão, Ciência da Computação, UFMT
 
 ## 🎯 Objetivo
-Permitir que a equipe explore ambientes de risco à distância, vendo pela perspectiva do robô e contando com análise de imagem feita a bordo.
+O projeto nasce da parceria entre o **Corpo de Bombeiros** e o **Instituto de Computação (IC) da UFMT**, com o objetivo de levar soluções robóticas para apoio operacional em ambientes de difícil acesso ou risco.
+Dentro dessa iniciativa, nosso grupo de robótica assumiu o desafio de integrar **Inteligência Artificial embarcada** e habilitar o uso de **óculos de Visão em Primeira Pessoa (FPV)**, permitindo que a equipe acompanhe o campo em tempo real pela perspectiva do robô e conte com suporte computacional a bordo para apoiar a tomada de decisão.
+Além do processamento embarcado no microcomputador do robô, o projeto conta com o apoio do **supercomputador destinado pelo governo ao Instituto de Computação**, sob responsabilidade do próprio IC, viabilizando o treinamento e o aprimoramento dos modelos de Inteligência Artificial aplicados ao cão-robô.
 
 ## 📅 Linha do tempo
-- **Fase 1 – [descreva]** 
-  ![Fase 1](docs/imagens/01-nome-da-fase.jpg)
-- **Fase 2 – [descreva]** 
-  ![Fase 2](docs/imagens/02-nome-da-fase.jpg)
-- **Fase 3 – Integração do FPV** (a fazer)
-- **Fase 4 – IA embarcada** (a fazer)
-
-## 🧰 Tecnologias
-- **Python**: IA embarcada, visão computacional, comunicação
-- **C**: controle dos motores e servos
-- Microcomputador: [modelo, ex.: Raspberry Pi / Jetson]
-
-## 📁 Estrutura
-- `docs/imagens/`: fotos e vídeos
-- `hardware/`: estrutura, atuadores, lista de materiais
-- `firmware/`: código em C
-- `ia-embarcada/`: modelos e scripts em Python
-- `fpv-oculos/`: transmissão de vídeo para os óculos
-
-## ✅ Próximos passos
-- [ ] Concluir a estrutura mecânica
-- [ ] Implementar a marcha
-- [ ] Integrar câmera e óculos FPV
-- [ ] Rodar o primeiro modelo de IA no microcomputador
+- **Fase 1 – Rcebimento do Cachorro Robô** 
